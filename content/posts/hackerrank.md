@@ -2371,3 +2371,21 @@ public class Calcula extends Mitad {
 Mitad m1 = new Calcula();
 int n3 = m1.calculaMitad(n1, n2);
 ```
+
+### charAt
+
+```java
+public class Main {
+  public static void main(String[] args) {
+
+    String theString = "Hola mundo";
+    System.out.println(theString.charAt(11));
+  }
+}
+```
+
+### output
+
+```java
+StringIndexOutOfBoundsException is thrown at runtime
+```

@@ -2389,3 +2389,14 @@ public class Main {
 ```java
 StringIndexOutOfBoundsException is thrown at runtime
 ```
+
+### Pick one o more options
+
+| Afirmacion                                   | ¿Correcta?         | Explicacion                                                                                        |
+| -------------------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------- |
+| - It is platform-dependent                   | :x:                | REST es independiente de la platadorma                                                             |
+| - It is language-independent                 | :white_check_mark: | Puede implementarse y consumise desde distintos lenguajes de programacion                          |
+| - It can be used even if there is a firewall | :white_check_mark: | Puede utilizar HTTP/HTTPS, normalmente a traves de puertos permitidos como el 80 y 443             |
+| - It has no built-in security                | :white_check_mark: | REST no define un mecanismo de seguridad propio; se puede implementar autenticacion y autorizacion |
+| - It can be used on top HTTPS                | :white_check_mark: | REST puede utilizar HTTPS para cifrar la comunicacion                                              |
+| - Request and respone highlight              | :warning:          | La afirmacion esta incompleta. Si dice que REST utiliza request y response, es correcta            |

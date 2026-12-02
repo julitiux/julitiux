@@ -2402,3 +2402,14 @@ StringIndexOutOfBoundsException is thrown at runtime
 | - It has no built-in security                | :white_check_mark: | REST no define un mecanismo de seguridad propio; se puede implementar autenticacion y autorizacion |
 | - It can be used on top HTTPS                | :white_check_mark: | REST puede utilizar HTTPS para cifrar la comunicacion                                              |
 | - Request and respone highlight              | :warning:          | La afirmacion esta incompleta. Si dice que REST utiliza request y response, es correcta            |
+
+### HTTP uses status code to indicate how a specific HTTP request was handled.Which of the following is true ?
+
+### Pick ONE o MORE options
+
+| Afirmacion                                                                                                                                          | ¿Correcta?         |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
+| - HTTP status code are divided into 4 main groups based on the kind of response they are related to.                                                | :x:                |
+| - HTTP status code are divided into 5 main groups based on the kind of response they are related to.                                                | :white_check_mark: |
+| - In case of an unauthorized acces attempt, the HTTP status code 401 should be returned. If access is authorized but the client is lacking required | :white_check_mark: |
+| - In case of an unauthorized acces attempt, HTTP status code 403 should be returned. If access is authorized but the client is lacking required pe  | :white_check_mark: |

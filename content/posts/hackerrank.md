@@ -2407,9 +2407,9 @@ StringIndexOutOfBoundsException is thrown at runtime
 
 ### Pick ONE o MORE options
 
-| Afirmacion                                                                                                                                          | ¿Correcta?         |
-| --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| - HTTP status code are divided into 4 main groups based on the kind of response they are related to.                                                | :x:                |
-| - HTTP status code are divided into 5 main groups based on the kind of response they are related to.                                                | :white_check_mark: |
-| - In case of an unauthorized acces attempt, the HTTP status code 401 should be returned. If access is authorized but the client is lacking required | :white_check_mark: |
-| - In case of an unauthorized acces attempt, HTTP status code 403 should be returned. If access is authorized but the client is lacking required pe  | :white_check_mark: |
+| Afirmacion                                                                                                                                                                                                   | ¿Correcta?         |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
+| - HTTP status code are divided into 4 main groups based on the kind of response they are related to.                                                                                                         | :x:                |
+| - HTTP status code are divided into 5 main groups based on the kind of response they are related to.                                                                                                         | :white_check_mark: |
+| - In case of an unauthorized acces attempt, the HTTP status code 401 should be returned. If access is authorized but the client is lacking required permissions, the HTTP status code 403 should be returned | :white_check_mark: |
+| - In case of an unauthorized acces attempt, HTTP status code 403 should be returned. If access is authorized but the client is lacking required permissions, the HTTP status code 401 should be returned     | :x:                |

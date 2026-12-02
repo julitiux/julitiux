@@ -2390,7 +2390,9 @@ public class Main {
 StringIndexOutOfBoundsException is thrown at runtime
 ```
 
-### Pick one o more options
+### Aformacion de REST APIs
+
+### Pick ONE o MORE options
 
 | Afirmacion                                   | ¿Correcta?         | Explicacion                                                                                        |
 | -------------------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------- |

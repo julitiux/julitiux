@@ -1164,3 +1164,5 @@ return switch(pip) {
 ```
 
 # Chapter 7 - Using Powerful Patter Matching
+
+## PAtter Matching with instanceof

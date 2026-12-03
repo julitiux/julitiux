@@ -1195,3 +1195,5 @@ public String stringAndNotEmpty(CharSequence data) {
   return data instanceof String str && !str.isBlank() ? "yep" : "nope";
 }
 ```
+
+## Using Type Matching

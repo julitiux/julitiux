@@ -1166,3 +1166,32 @@ return switch(pip) {
 # Chapter 7 - Using Powerful Patter Matching
 
 ## PAtter Matching with instanceof
+
+### pattern/vsca/CheckBlank.java
+
+```java
+public void process(CharSequence data) {
+  if(data instanceof String) {
+    System.out.println("The data is blank?: " + data.isBlank()); //ERROR
+  }
+}
+```
+
+```java
+if(data instanceof String) {
+  String str = (String) data;
+  System.out.println("The data is blank?: " + data.isBlank()); // NO ERROR :)
+}
+```
+
+```java
+if(data instanceof String str) {
+  System.out.println("The data is blank?: " + data.isBlank()); // BETTER :D
+}
+```
+
+```java
+public String stringAndNotEmpty(CharSequence data) {
+  return data instanceof String str && !str.isBlank() ? "yep" : "nope";
+}
+```

@@ -1209,3 +1209,9 @@ public interface Trade {}
 ```java
 public record Buy(String ticker, int quantity) implements Trade {}
 ```
+
+### pattern/vsca/Sell.java
+
+```java
+public record Sell(String ticker, int quantity) implements Trade {}
+```

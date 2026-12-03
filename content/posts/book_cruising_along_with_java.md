@@ -1162,3 +1162,5 @@ return switch(pip) {
   case SIX -> 50;
 };
 ```
+
+# Chapter 7 - Using Powerful Patter Matching

@@ -1203,3 +1203,9 @@ public String stringAndNotEmpty(CharSequence data) {
 ```java
 public interface Trade {}
 ```
+
+### pattern/vsca/Buy.java
+
+```java
+public record Buy(String ticker, int quantity) implements Trade {}
+```

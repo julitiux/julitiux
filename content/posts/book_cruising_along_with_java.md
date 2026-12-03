@@ -1197,3 +1197,9 @@ public String stringAndNotEmpty(CharSequence data) {
 ```
 
 ## Using Type Matching
+
+### pattern/vsca/Trade.java
+
+```java
+public interface Trade {}
+```

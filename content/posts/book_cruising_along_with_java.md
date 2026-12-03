@@ -250,7 +250,7 @@ String var = "please don't"; //Possible, but not a good idea
 System.out.println(var); //prints: please don't
 ```
 
-# Reducing Clutter with Text Blocks
+# Chapter 3 - Reducing Clutter with Text Blocks
 
 ## From Noisy to Nice
 
@@ -524,7 +524,7 @@ return """
   }""".formatted(childElements);
 ```
 
-# Chapter 4 Programming with Records
+# Chapter 4 - Programming with Records
 
 ## From Verbose to Succinct
 
@@ -769,7 +769,7 @@ public static void printPricesOver500(List<String> tickers) {
 }
 ```
 
-# Designing with Sealed Classes and Interfaces
+# Chapter 5 - Designing with Sealed Classes and Interfaces
 
 To facilitate such requirements Java has evolved to include sealed classes and sealed interfaces. An interface or a class marked as sealed clearly specifies what can be implemented or extended from it. This provided a way to close the hierarchy with only the desired memebers. Any attempt to extend the hierarchy further will result in a compilation error.
 
@@ -961,7 +961,7 @@ class LaughterPower implements ExperimentalPower {
 }
 ```
 
-# Switching to Switch Expression
+# Chapter 6 - Switching to Switch Expression
 
 ## From Statements to Expressions
 

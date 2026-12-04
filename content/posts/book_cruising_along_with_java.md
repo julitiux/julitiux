@@ -1285,3 +1285,5 @@ switch(trade) {
   case Trade unexpected -> thrown new TradingException("invalid trade");
 }
 ```
+
+## Matching null

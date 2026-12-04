@@ -1331,3 +1331,5 @@ public static boolean processTrade(Trade trade) {
   }
 }
 ```
+
+## Guarded patterns

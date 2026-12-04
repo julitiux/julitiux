@@ -1307,3 +1307,17 @@ try {
   System.out.println(ex);
 }
 ```
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case null -> {
+      System.out.println("null is a smell");
+      throw new TradingException("trade was null !!!");
+    }
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+    default -> thrown new TradingException("invalid trade");
+  }
+}
+```

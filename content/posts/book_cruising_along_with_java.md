@@ -1333,3 +1333,30 @@ public static boolean processTrade(Trade trade) {
 ```
 
 ## Guarded patterns
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case Buy buy when buy.quantity() > 5000 -> {
+      generateAuditEventFor(buy);
+      yield performPurchase(buy.ticker(), buy.quantity());
+    }
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+    case Trade unexpected -> throw new TradingException("invalid trade");
+  };
+}
+```
+
+```terminal
+System.out.println(new Buy("GOOG", 5001));
+System.out.println(new Sell("TSLA", 1000));
+```
+
+```terminal
+Audit request generated for Buy[ticker=GOOG, quantity=5001]
+performing a purchase operation for GOOG
+true
+performing a sell operation for TSLA
+true
+```

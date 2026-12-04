@@ -1275,3 +1275,13 @@ switch(trade) {
   default: thrown new TradingException("invalid trade");
 }
 ```
+
+### pattern/vsca/ProcessTrade.java
+
+```java
+switch(trade) {
+  case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+  case Sell sell -> performSell(sell.ticker(), sell.quantity());
+  case Trade unexpected -> thrown new TradingException("invalid trade");
+}
+```

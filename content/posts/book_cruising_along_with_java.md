@@ -1254,3 +1254,14 @@ public static boolean processTrade(Trade trade) {
   }
 }
 ```
+
+### patter/vsca/ProcessTrade.java
+
+```java
+public static void main(String[] args) {
+  System.out.println(processTrade(new Buy("GOOG", 1000)));
+  System.out.println(processTrade(new Sell("TSLA", 500)));
+  System.out.println(processTrade(new Buy("AAPL", 1000)));
+  System.out.println(processTrade(new Sell("AMZN", 2000)));
+}
+```

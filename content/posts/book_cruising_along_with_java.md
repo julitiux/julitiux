@@ -1265,3 +1265,13 @@ public static void main(String[] args) {
   System.out.println(processTrade(new Sell("AMZN", 2000)));
 }
 ```
+
+### pattern/vsca/ProcessTrade.java
+
+```java
+switch(trade) {
+  case Buy buy: return performPurchase(buy.ticker(), buy.quantity());
+  case Sell sell: return performSell(sell.ticker(), sell.quantity());
+  default: thrown new TradingException("invalid trade");
+}
+```

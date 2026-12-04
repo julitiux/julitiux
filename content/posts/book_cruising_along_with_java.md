@@ -1321,3 +1321,13 @@ public static boolean processTrade(Trade trade) {
   }
 }
 ```
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+    case null, default -> thrown new TradingException("invalid trade");
+  }
+}
+```

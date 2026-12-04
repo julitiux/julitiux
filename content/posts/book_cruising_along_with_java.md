@@ -1287,3 +1287,23 @@ switch(trade) {
 ```
 
 ## Matching null
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+    default: thrown new TradingException("invalid trade");
+  }
+}
+```
+
+Let's call this method with argument instead of a valid instance of Buy or Sell
+
+```java
+try {
+  System.out.println(processTrade(null));
+} catch(Exception ex) {
+  System.out.println(ex);
+}
+```

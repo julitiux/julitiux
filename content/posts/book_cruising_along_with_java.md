@@ -1215,3 +1215,13 @@ public record Buy(String ticker, int quantity) implements Trade {}
 ```java
 public record Sell(String ticker, int quantity) implements Trade {}
 ```
+
+### pattern/vsca/TradingException.java
+
+```java
+public class TradingException extends RuntimeException {
+  public TradingException(String message) {
+    super(message);
+  }
+}
+```

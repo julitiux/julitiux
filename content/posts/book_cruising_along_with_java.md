@@ -1225,3 +1225,20 @@ public class TradingException extends RuntimeException {
   }
 }
 ```
+
+### pattern/vsca/ProcessTrade.java
+
+```java
+public class ProcessTrade {
+
+  public static boolean performPurchase(String ticker, int quantity) {
+    System.out.println("performing a purchase operation for " + ticker);
+    return true;
+  }
+
+  public static boolean performSell(String ticker, int quantity) {
+    System.out.println("performing a sell operation for " + ticker);
+    return true;
+  }
+}
+```

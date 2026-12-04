@@ -1360,3 +1360,30 @@ true
 performing a sell operation for TSLA
 true
 ```
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case Buy buy when buy.quantity() > 5000 -> {
+      generateAuditEventFor(buy);
+      yield performPurchase(buy.ticker(), buy.quantity());
+    }
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell when sell.quantity() > 500 && sell.ticker().equals("TSLA") -> {
+      generateAuditEventFor(sell);
+      yield performSell(sell.ticker(), sell.quantity());
+    }
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+    case Trade unexpected -> throw new TradingException("invalid trade");
+  };
+}
+```
+
+```terminal
+Audit request generated for Buy[ticker=GOOG, quantity=5001]
+performing a purchase operation for GOOG
+true
+Audit request generated for Sell[ticker=TSLA, quantity=1000]
+performing a sell operation for TSLA
+true
+```

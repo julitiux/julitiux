@@ -1546,3 +1546,15 @@ java.lang.MatchException
 ```
 
 ## Pattern Matching Primitice Types
+
+```java
+int max = 1000;
+double radium226HalfLifeYears = 1600.00;
+double radium228HalfLifeYears = 6.70;
+doble ageOfUniverse = 13_700_000_000.00;
+
+var isTrue = max instanceof double; //unconditional (compile time)
+var isAlsoTrue = radium226HalfLifeYear instanceof int; //exact (runtime)
+var isFalse = radium228HalfLifeYears instanceof int; //not exact (runtime)
+var isAlsoFalse = ageOfUniverse instanceof int; //not exact (runtime)
+```

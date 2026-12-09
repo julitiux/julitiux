@@ -1494,3 +1494,5 @@ true
 performing a sell operation for AMZN
 true
 ```
+
+## Deciding to Use default or Not

@@ -1452,3 +1452,5 @@ public static boolean processTrade(Trade trade) {
 error: this case label is dominated by a preceding case label
        case Buy buy when buy.quantity() > 5000 -> {
 ```
+
+## Completeness Check

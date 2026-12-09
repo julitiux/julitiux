@@ -1414,3 +1414,5 @@ Audit request generated for Sell[ticker=TSLA, quantity=1000]
 performing a sell operation for TSLA
 true
 ```
+
+## Dominance Check

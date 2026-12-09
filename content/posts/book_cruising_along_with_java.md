@@ -1470,3 +1470,27 @@ error: the switch expression does not cover all possible input values
 ```
 
 ## Completeness Check and Sealed Classes/Interfaces
+
+```java
+public sealed interface Trade permits Buy, Sell {}
+```
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+  };
+}
+```
+
+```terminal
+performing a purchase operation for GOOG
+true
+performing a sell operation for TSLA
+true
+performing a purchase operation for AAPL
+true
+performing a sell operation for AMZN
+true
+```

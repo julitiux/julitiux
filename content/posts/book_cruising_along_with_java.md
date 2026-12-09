@@ -1496,3 +1496,51 @@ true
 ```
 
 ## Deciding to Use default or Not
+
+```java
+public sealed interface TimeOfDay {}
+```
+
+```java
+final class Day implements TimeOfDay {}
+```
+
+```java
+final class Night implements TimeOfDay {}
+```
+
+```java
+public class ProcessTimeOfDay {
+  public static String greet(TimeOfDay timeOfDay) {
+    return switch(timeOfDay){
+      case Day day -> "good day";
+      case Night night -> "good night";
+    };
+  }
+}
+```
+
+```java
+public class Exercise {
+  public static void main(String[] args) {
+    try {
+      for(var subClasses : TimeOfDay.class.getPermittedSubclasses()) {
+        var instance = (TimeOfDay) subClasses.getDeclaredConstructor().newInstance();
+        System.out.println(ProcessTimeOfDay.greet(instance));
+      }
+    } catch(Exception ex) {
+      Syste.out.println(ex);
+    }
+  }
+}
+```
+
+```java
+final class Dawn Implements TimeOfDay {}
+```
+
+```terminal
+good day
+good night
+java.lang.MatchException
+```

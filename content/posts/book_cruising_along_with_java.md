@@ -1416,3 +1416,19 @@ true
 ```
 
 ## Dominance Check
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    //ERROR
+    case Trade unexpected -> throw new TradingException("invalid trade");
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+  };
+}
+```
+
+```terminal
+error: this case label is dominated by a preceding case label
+       case Sell sell -> performSell(sell.ticker(), sell.quantity());
+```

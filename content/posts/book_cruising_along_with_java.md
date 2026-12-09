@@ -1544,3 +1544,5 @@ good day
 good night
 java.lang.MatchException
 ```
+
+## Pattern Matching Primitice Types

@@ -1468,3 +1468,5 @@ public static boolean processTrade(Trade trade) {
 error: the switch expression does not cover all possible input values
        return switch(trade) {
 ```
+
+## Completeness Check and Sealed Classes/Interfaces

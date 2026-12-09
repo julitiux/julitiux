@@ -1432,3 +1432,23 @@ public static boolean processTrade(Trade trade) {
 error: this case label is dominated by a preceding case label
        case Sell sell -> performSell(sell.ticker(), sell.quantity());
 ```
+
+```java
+public static boolean processTrade(Trade trade) {
+  return switch(trade) {
+    //ERROR
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Buy buy when buy.quantity() > 5000 -> {
+      generateAuditEventFor(buy);
+      yield performPurchase(buy.ticker(), buy.quantity());
+    }
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+    case Trade unexpected -> throw new TradingException("invelid trade");
+  };
+}
+```
+
+```terminal
+error: this case label is dominated by a preceding case label
+       case Buy buy when buy.quantity() > 5000 -> {
+```

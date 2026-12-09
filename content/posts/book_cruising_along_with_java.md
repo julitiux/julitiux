@@ -1558,3 +1558,37 @@ var isAlsoTrue = radium226HalfLifeYear instanceof int; //exact (runtime)
 var isFalse = radium228HalfLifeYears instanceof int; //not exact (runtime)
 var isAlsoFalse = ageOfUniverse instanceof int; //not exact (runtime)
 ```
+
+```java
+record Tire(double pressure) {}
+```
+
+```java
+public static TirePressureCheck {
+  public static void main(String[] args) {
+    System.out.println(checkPressure(new Tire(30.25)));
+    System.out.println(checkPressure(new Tire(30.0)));
+    System.out.println(checkPressure(new Tire(32.0)));
+    System.out.println(checkPressure(new Tire(33.9)));
+  }
+}
+```
+
+```java
+//method of TirePressureCheck
+public static String checkPressure(Tire tire) {
+  var recommendation = switch(tire.pressure()) {
+    case int i when i == 32 -> "tire looks good";
+    case double d when i == 32 -> "deflate tire a little";
+    case double d -> "tire needs more air";
+  };
+  return "%.2f PSI, %s".formatted(tire.pressure(), recommendation);
+}
+```
+
+```terminal
+30.25 PSI, tire needs more air
+30.00 PSI, tire needs more air
+32.00 PSI, tire looks good
+33.90 PSI, deflate tire a little
+```

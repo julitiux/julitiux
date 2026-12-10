@@ -1625,3 +1625,10 @@ public static boolean processTrade {
 ```
 
 ## Unamed Variables in Pattern Matching
+
+```java
+case Buy(var ticker, var count) -> {
+  System.out.println("Buying " + ticker);
+  yield true;
+}
+```

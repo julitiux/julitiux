@@ -1594,3 +1594,21 @@ public static String checkPressure(Tire tire) {
 ```
 
 ## Destructuring Records When Pattern Matching
+
+```java
+public static boolean processTrade {
+  return switch(trade) {
+    case Buy buy -> performPurchase(buy.ticker(), buy.quantity());
+    case Sell sell -> performSell(sell.ticker(), sell.quantity());
+  };
+}
+```
+
+```java
+public static boolean processTrade {
+  return switch(trade) {
+    case Buy(String ticker, int count) -> performPurchase(ticker, quantity);
+    case Sell(String ticker, int count) -> performSell(ticker, quantity);
+  };
+}
+```

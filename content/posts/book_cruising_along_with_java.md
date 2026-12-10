@@ -1643,3 +1643,5 @@ case Buy(var ticker, var _) -> {
 ```java
 case DoubleTrade(Buy(var ticker, int _), Sell) -> ...
 ```
+
+# Chapter 8 - Modularizing Your Java Applications

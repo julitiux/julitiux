@@ -1645,3 +1645,5 @@ case DoubleTrade(Buy(var ticker, int _), Sell) -> ...
 ```
 
 # Chapter 8 - Modularizing Your Java Applications
+
+## Maven, Gradle, and Modularization

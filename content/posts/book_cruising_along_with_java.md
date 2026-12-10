@@ -1659,3 +1659,16 @@ case DoubleTrade(Buy(var ticker, int _), Sell) -> ...
 - create smaller, targeted deployments
 
 ## Modularized Java
+
+```terminal
+java --list-modules
+```
+
+```terminal
+ava.base@24
+java.compiler@24
+java.datatransfer@24
+java.desktop@24
+java.instrument@24
+...
+```

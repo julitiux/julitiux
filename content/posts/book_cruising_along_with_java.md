@@ -1647,3 +1647,13 @@ case DoubleTrade(Buy(var ticker, int _), Sell) -> ...
 # Chapter 8 - Modularizing Your Java Applications
 
 ## Maven, Gradle, and Modularization
+
+## Modules and the Benefits of Modularization
+
+- clearly define the boundaries of subsystems
+- thoroughly encapsulate the internals of modules or subsystems
+- clarify dependencies at compile time and runtime
+- make applications more secure
+- easily validate architectural specifications related to dependencies
+- provide stricter access control
+- create smaller, targeted deployments

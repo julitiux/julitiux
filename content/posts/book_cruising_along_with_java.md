@@ -1623,3 +1623,5 @@ public static boolean processTrade {
   };
 }
 ```
+
+## Unamed Variables in Pattern Matching

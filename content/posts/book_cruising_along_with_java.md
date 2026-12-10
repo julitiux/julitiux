@@ -1639,3 +1639,7 @@ case Buy(var ticker, var _) -> {
   yield true;
 }
 ```
+
+```java
+case DoubleTrade(Buy(var ticker, int _), Sell) -> ...
+```

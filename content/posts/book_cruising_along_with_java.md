@@ -1592,3 +1592,5 @@ public static String checkPressure(Tire tire) {
 32.00 PSI, tire looks good
 33.90 PSI, deflate tire a little
 ```
+
+## Destructuring Records When Pattern Matching

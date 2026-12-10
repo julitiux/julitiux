@@ -1657,3 +1657,5 @@ case DoubleTrade(Buy(var ticker, int _), Sell) -> ...
 - easily validate architectural specifications related to dependencies
 - provide stricter access control
 - create smaller, targeted deployments
+
+## Modularized Java

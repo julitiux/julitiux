@@ -1614,3 +1614,12 @@ public static boolean processTrade {
 ```
 
 ## Type Inference with Destructuring Records
+
+```java
+public static boolean processTrade {
+  return switch(trade) {
+    case Buy(var ticker, var count) -> performPurchase(ticker, quantity);
+    case Sell(String ticker, int count) -> performSell(ticker, quantity);
+  };
+}
+```

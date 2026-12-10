@@ -1672,3 +1672,5 @@ java.desktop@24
 java.instrument@24
 ...
 ```
+
+## Starting with a Legazy Application

@@ -1632,3 +1632,10 @@ case Buy(var ticker, var count) -> {
   yield true;
 }
 ```
+
+```java
+case Buy(var ticker, var _) -> {
+  System.out.println("Buying " + ticker);
+  yield true;
+}
+```

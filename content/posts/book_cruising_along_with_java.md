@@ -1612,3 +1612,5 @@ public static boolean processTrade {
   };
 }
 ```
+
+## Type Inference with Destructuring Records

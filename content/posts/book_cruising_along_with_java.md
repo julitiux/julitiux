@@ -1704,3 +1704,18 @@ public record Location(double latitude, double longitude) {}
 ```
 
 ## The iss Subproject
+
+### creatingmodules/spaceinfov1/iss/src/main/java/iss/ISSSpaceStation.java
+
+```java
+package iss;
+
+public class ISSSpaceStation implements SpaceStation {
+
+  public SpaceStationInfo lookup() {
+    return new SpaceStation(
+      new ISSLocation().lookupLocation(),
+      new ISSPeople().lookupPeople());
+  }
+}
+```

@@ -1800,3 +1800,13 @@ $DEPDIR/jackson-core-2.6.7.jar
 java -classpath spaceclient/target/spaceclient-1.0.jar:$DEPENDENCIES\
   spaceclient.SpaceClient
 ```
+
+```terminal
+Please enter the space station you're interested in:
+ISS
+Current latitude and longitude of ISS: (-22.6616, 159.263)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+  Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+  Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
+  Sunita Williams
+```

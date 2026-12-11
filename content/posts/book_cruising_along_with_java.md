@@ -1749,3 +1749,37 @@ public class ISSPeople {
 ```
 
 ## The spaceclient Subproject
+
+### creatingmodules/spaceinfov1/spaceclient/src/main/java/spaceclient/SpaceClient.java
+
+```java
+package spaceclient;
+
+public class SpaceClient {
+  public class void main(String[] args) {
+    System.out.println("Please enter the space station you're interested in: ")
+
+    try(var scanner = new Scanner(System.in)) {
+      var spaceStationName = scanner.nextLine();
+
+      if(!spaceStationName.equals("ISS")) {
+        System.out.println("Space station with name %s not found". formatted(spaceStationName))
+      } else {
+        var issLocation = new ISSLocation();
+        var location = issLocation.lookupLocation();
+        System.out.println(
+          "Current latitude and longitud of %s: (%g, %g)"
+            .formatted(spaceStationName,
+              location.latitude(),
+              location.longitud())
+        );
+
+        System.out.println("Current occupants of %s: %s"
+          .formatted(spaceStationName, String.join(", ", occupants)));
+      }
+    } catch(Exception ex) {
+      System.out.println(ex.getMessage());
+    }
+  }
+}
+```

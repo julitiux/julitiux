@@ -1674,3 +1674,15 @@ java.instrument@24
 ```
 
 ## Starting with a Legazy Application
+
+## The space Subproject
+
+### creatingmodules/spaceinfov1/space/src/main/java/space/SpaceStation.java
+
+```java
+package space
+
+public interface SpaceStation {
+  SpaceStation lookup();
+}
+```

@@ -1719,3 +1719,17 @@ public class ISSSpaceStation implements SpaceStation {
   }
 }
 ```
+
+### creatingmodules/spaceinfov1/iss/src/main/java/iss/location/ISSLocation.java
+
+```java
+package iss.location;
+
+public class ISSLocation {
+  public Location lookupLocation() {
+    //gets raw data from the iss-now URL and parses the JSON response
+    //Please view the code from the book website for full listing
+    //...
+  }
+}
+```

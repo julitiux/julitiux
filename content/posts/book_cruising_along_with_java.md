@@ -1783,3 +1783,5 @@ public class SpaceClient {
   }
 }
 ```
+
+## Building and Running the Legacy Code

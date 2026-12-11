@@ -1694,3 +1694,11 @@ package space;
 
 public record SpaceStationInfo(Location location, List<String> occupants) {}
 ```
+
+### creatingmodules/spaceinfov1/space/src/main/java/space/Location.java
+
+```java
+package space;
+
+public record Location(double latitude, double longitude) {}
+```

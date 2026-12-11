@@ -1733,3 +1733,17 @@ public class ISSLocation {
   }
 }
 ```
+
+### creatingmodules/spaceinfov1/iss/src/main/java/iss/location/ISSPeople.java
+
+```java
+package iss.people;
+
+public class ISSPeople {
+  public List<String> lookupPeople() {
+    //gets raw data from the astros URL and parses the JSON response
+    //Please view the code from the book website for full listin
+    //...
+  }
+}
+```

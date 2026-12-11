@@ -1785,3 +1785,18 @@ public class SpaceClient {
 ```
 
 ## Building and Running the Legacy Code
+
+### creatingmodules/spaceinfov1/run.sh
+
+```terminal
+mvn package
+mvn dependency:copy-dependencies
+
+export DEPDIR=spaceclient/target/dependency
+export DEPENDENCIES=$DEPDIR/space-1.0.jar:$DEPDIR/iss-1.0.jar:\
+$DEPDIR/jackson-annotations-2.6.0.jar:$DEPDIR/jackson-databind-2.6.7.jar:\
+$DEPDIR/jackson-core-2.6.7.jar
+
+java -classpath spaceclient/target/spaceclient-1.0.jar:$DEPENDENCIES\
+  spaceclient.SpaceClient
+```

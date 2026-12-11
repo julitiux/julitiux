@@ -1686,3 +1686,11 @@ public interface SpaceStation {
   SpaceStation lookup();
 }
 ```
+
+### creatingmodules/spaceinfov1/space/src/main/java/space/SpaceStation.java
+
+```java
+package space;
+
+public record SpaceStationInfo(Location location, List<String> occupants) {}
+```

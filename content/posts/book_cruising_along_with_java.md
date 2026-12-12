@@ -1835,6 +1835,7 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 | | | | |____module-info.java
 | | | | |____space
 | | | | | |____Location.java
+
 | | | | | |____SpaceStationInfo.java
 | | | | | |____SpaceStation.java
 ```
@@ -1846,3 +1847,12 @@ module space.base {
 ```
 
 ## Modularizing the iss Subproject
+
+```java
+module iss.info {
+  export iss;
+
+  requires space.base;
+  requires jackson.databind;
+}
+```

@@ -1856,3 +1856,5 @@ module iss.info {
   requires jackson.databind;
 }
 ```
+
+## Modularizing the spaceclient Subproject

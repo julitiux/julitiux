@@ -1858,3 +1858,10 @@ module iss.info {
 ```
 
 ## Modularizing the spaceclient Subproject
+
+```java
+module space.client {
+  requires space.base;
+  requires iss.info;
+}
+```

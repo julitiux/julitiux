@@ -1817,9 +1817,30 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 
 ## Modularizing the space Subproject
 
+```terminal
+.
+|____iss
+| |____...
+|____pom.xml
+|____run.sh
+|____spaceclient
+| |____...
+|____space
+| |____pom.xml
+| |____src
+| | |____test
+| | | |____...
+| | |____main
+| | | |____java
+| | | | |____module-info.java
+| | | | |____space
+| | | | | |____Location.java
+| | | | | |____SpaceStationInfo.java
+| | | | | |____SpaceStation.java
+```
+
 ```java
 module space.base {
   exports space;
-
 }
 ```

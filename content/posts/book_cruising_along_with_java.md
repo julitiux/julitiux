@@ -1816,3 +1816,10 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 ## Modularizing the Space Station Application
 
 ## Modularizing the space Subproject
+
+```java
+module space.base {
+  exports space;
+
+}
+```

@@ -1909,3 +1909,12 @@ public class SpaceClient {
   }
 }
 ```
+
+```terminal
+Please enter the space station you're interested in:
+ISS
+Current latitude and longitude of ISS: (-7.41650, 171.346)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+  Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+  Jeanette Epps, Alexander Grebenkin, Butch Wilmore, Sunita Williams
+```

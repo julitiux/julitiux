@@ -1865,3 +1865,17 @@ module space.client {
   requires iss.info;
 }
 ```
+
+```terminal
+...
+[ERROR] COMPILATION ERROR :
+[INFO] -------------------------------------------------------------
+[ERROR] .../SpaceClient.java:[4,11] package iss.location is not visible
+(package iss.location is declared in module iss.info,
+which does not export it)
+[ERROR] .../SpaceClient.java:[5,11] package iss.people is not visible
+(package iss.people is declared in module iss.info,
+which does not export it)
+[INFO] 2 errors
+...
+```

@@ -1879,3 +1879,33 @@ which does not export it)
 [INFO] 2 errors
 ...
 ```
+
+```java
+public class SpaceClient {
+
+  public static void main(String[] args) {
+    System.out.priintln("Please enter the space station you're interested in: ")
+
+    try(var scanner = new Scanner(System.in)) {
+      var spaceStationName = scanner.nextLine();
+      if(!spaceStationName.equals("ISS")) {
+        System.out.println("Space station with name %s not found".formatted(spaceStationName));
+      } else {
+        var spaceStation = new ISSSpaceStation();
+        var spaceStationInfo = spaceStation.lookup();
+
+        System.out.println(
+          "Current latitude and longitud of %s: (%g, %g)".formatted(
+          spaceStationName,
+          spaceStationInfo.location().latitude(),
+          spaceStationInfo.location().longitude()));
+
+        System.out.println("Current occupants of %s: %s".formatted(
+          spaceStationName, String.join(", ", spaceStationInfo.occupants())));
+      }
+    } catch(Exception ex) {
+      System.out.println(ex.getMessage());
+    }
+  }
+}
+```

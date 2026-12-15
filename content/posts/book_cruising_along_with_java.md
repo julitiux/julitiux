@@ -1918,3 +1918,5 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
   Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
   Jeanette Epps, Alexander Grebenkin, Butch Wilmore, Sunita Williams
 ```
+
+## Architectural Constraints Promoted by Modules

@@ -2008,3 +2008,17 @@ bin conf include legal lib release
 contents of mod-jlink/target/maven-jlink/default/bin
 java keytool spaceclientapp
 ```
+
+### multiplemodules/spaceinfov5/run.sh
+
+```terminal
+echo "number of modules in the JRE java"
+java --list-modules | wc -l
+```
+
+The output shows the number of modules that are part of the JDK
+
+```terminal
+number of modules in the JRE java
+    69
+```

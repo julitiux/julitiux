@@ -2078,3 +2078,23 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
     Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
     Sunita Williams
 ```
+
+### multiplemodules/spaceinfov5/run.sh
+
+```terminal
+echo "Running the launcher"
+mod-jlink/target/maven-jlink/default/bin/spaceclientapp
+```
+
+The output from this easier option to execute is shown next:
+
+```terminal
+Running the launcher
+Please enter the space station you're interested in:
+ISS
+Current latitude and longitude of ISS: (50.8094, -112.415)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+    Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+    Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
+    Sunita Williams
+```

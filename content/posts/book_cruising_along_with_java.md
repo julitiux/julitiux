@@ -1993,3 +1993,7 @@ module space.client {
 ## Using Transitive When Refactoring a Module
 
 ## Targeted Linking Using jlink
+
+```terminal
+<launcher>spaceclientapp=space.client/spaceclient.SpaceClient</launcher>
+```

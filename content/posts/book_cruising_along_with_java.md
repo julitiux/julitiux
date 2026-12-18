@@ -1972,3 +1972,20 @@ module space.client {
   requires iss.info;
 }
 ```
+
+Remove the unnecessary burden:
+
+```java
+module iss.info {
+  export iss;
+
+  requires transitive space.base;
+  requires jackson.databind;
+}
+```
+
+```java
+module space.client {
+  requires iss.info;
+}
+```

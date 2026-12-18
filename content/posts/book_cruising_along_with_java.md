@@ -1936,3 +1936,15 @@ jackson.annotations@2.6.0 automatic
 requires java.base mandated
 contains com.fasterxml.jackson.annotation
 ```
+
+```terminal
+> jar -d -f iss-1.0.jar
+```
+
+```terminal
+iss.info jar:file:...target/dependency/iss-1.0.jar!/module-info.class
+exports iss
+requires jackson.databind
+requires java.base mandated
+requires space.base
+```

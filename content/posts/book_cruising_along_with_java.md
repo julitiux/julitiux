@@ -1997,3 +1997,14 @@ module space.client {
 ```terminal
 <launcher>spaceclientapp=space.client/spaceclient.SpaceClient</launcher>
 ```
+
+### multiplemodules/spaceinfov5/run.sh
+
+```terminal
+mvn package
+
+contents of mod-jlink/target/maven-jlink/default
+bin conf include legal lib release
+contents of mod-jlink/target/maven-jlink/default/bin
+java keytool spaceclientapp
+```

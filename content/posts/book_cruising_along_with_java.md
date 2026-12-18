@@ -1950,3 +1950,5 @@ requires space.base
 ```
 
 ## Defininf APIs in a Modular Way
+
+## Using Transitive for Exposing Third-Party Types

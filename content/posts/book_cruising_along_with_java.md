@@ -1952,3 +1952,23 @@ requires space.base
 ## Defininf APIs in a Modular Way
 
 ## Using Transitive for Exposing Third-Party Types
+
+Here's the module descriptor for the iss.info module:
+
+```java
+module iss.info {
+  export iss;
+
+  requires space.base;
+  requires jackson.databind;
+}
+```
+
+And, here's the module descriptor for the space.client module:
+
+```java
+module space.client {
+  requires.space.base;
+  requires iss.info;
+}
+```

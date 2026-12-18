@@ -2036,3 +2036,24 @@ The output of the prevoius command is show here:
 number of modules in our precious little java
     8
 ```
+
+### multiplemodules/spaceinfov5/run.sh
+
+```terminal
+echo "modules in our precious little java"
+mod-jlink/target/maven-jlink/default/bin/java --list-modules
+```
+
+Let's take a look at the output:
+
+```terminal
+modules in our precious little java
+com.fasterxml.jackson.annotation@2.18.2
+com.fasterxml.jackson.core@2.18.2
+com.fasterxml.jackson.databind@2.18.2
+iss.info
+java.base@24
+java.logging@24
+space.base
+space.client
+```

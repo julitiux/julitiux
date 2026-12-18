@@ -2022,3 +2022,17 @@ The output shows the number of modules that are part of the JDK
 number of modules in the JRE java
     69
 ```
+
+### multiplemodules/spaceinfov5/run.sh
+
+```terminal
+echo "number of modules in our precious little java"
+mod-jlink/target/maven-jlink/default/bin/java --list-modules | wc -l
+```
+
+The output of the prevoius command is show here:
+
+```terminal
+number of modules in our precious little java
+    8
+```

@@ -1922,3 +1922,5 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 ## Architectural Constraints Promoted by Modules
 
 # Chapter 9 - Working with Modules
+
+## Exploring the Module Metadata

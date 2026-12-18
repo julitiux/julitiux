@@ -1989,3 +1989,5 @@ module space.client {
   requires iss.info;
 }
 ```
+
+## Using Transitive When Refactoring a Module

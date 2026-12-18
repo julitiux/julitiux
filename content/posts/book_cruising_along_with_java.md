@@ -2057,3 +2057,24 @@ java.logging@24
 space.base
 space.client
 ```
+
+### multiplemodules/spaceinfov5/run.sh
+
+```terminal
+echo "Running the targeted java"
+mod-jlink/target/maven-jlink/default/bin/java \
+    -m space.client/spaceclient.SpaceClient
+```
+
+We specify the module name and the main class name that we want to execute. The result of the execution is shown next:
+
+```terminal
+Running the targeted java
+Please enter the space station you're interested in:
+ISS
+Current latitude and longitude of ISS: (50.7912, -112.560)
+Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
+    Tracy Caldwell Dyson, Matthew Dominick, Michael Barratt,
+    Jeanette Epps, Alexander Grebenkin, Butch Wilmore,
+    Sunita Williams
+```

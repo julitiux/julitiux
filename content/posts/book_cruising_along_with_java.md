@@ -1924,3 +1924,15 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 # Chapter 9 - Working with Modules
 
 ## Exploring the Module Metadata
+
+```terminal
+> jar -d -f jackson-annotations-2.6.0.jar
+```
+
+```terminal
+No module descriptor found. Derived automatic module.
+
+jackson.annotations@2.6.0 automatic
+requires java.base mandated
+contains com.fasterxml.jackson.annotation
+```

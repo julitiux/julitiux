@@ -2100,3 +2100,5 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 ```
 
 # Chapter 10 - Creating Plug-ins with ServiceLoader
+
+## The Plug-in Architecture

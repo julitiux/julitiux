@@ -2202,6 +2202,8 @@ java -p bin/lib \
 
 ## Implementing a Plug-in
 
+## serviceloader/softdrink/cokevendor/com/cokevendor/cocacola/Coke.java
+
 ```java
 package com.cokevendor.cocacola;
 

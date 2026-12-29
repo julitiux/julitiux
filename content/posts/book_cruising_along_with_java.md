@@ -2225,3 +2225,29 @@ public class Coke implements Drink {
   }
 }
 ```
+
+## serviceloader/softdrink/cokevendor/com/cokevendor/cocacola/DietCoke.java
+
+```java
+package com.cokevendor.cocacola;
+
+import com.restaurants.products.Drink;
+import com.restaurants.health.LowCalorie;
+
+@LowCalorie
+public class DietCoke implements Drink {
+  public DietCoke() {
+    System.out.println("creating " + this);
+  }
+
+  @Override
+  public String getName() {
+    return "Diet Coke";
+  }
+
+  @Override
+  public in getSize() {
+    return 355;
+  }
+}
+```

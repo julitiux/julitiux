@@ -2103,4 +2103,19 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 
 ## The Plug-in Architecture
 
-## Defininf a Specification Module
+## Defining a Specification Module
+
+### serviceloader/softdrink/drinks/com/restaurant/products/Drink.java
+
+```java
+package com.restaurants.products;
+
+public interface Drink {
+  String getName();
+  int getSize();
+
+  default String getInfo() {
+    return "%s [%d]ml".formatted(getName(), getSize());
+  }
+}
+```

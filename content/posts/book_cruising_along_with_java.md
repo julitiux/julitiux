@@ -2201,3 +2201,25 @@ java -p bin/lib \
 ```
 
 ## Implementing a Plug-in
+
+```java
+package com.cokevendor.cocacola;
+
+import com.restaurants.products.Drink;
+
+public class Coke implements Drink {
+  public Coke() {
+    System.out.println("creating " + this);
+  }
+
+  @Override
+  public String getName() {
+    return "Coke";
+  }
+
+  @Override
+  public in getSize() {
+    return 355;
+  }
+}
+```

@@ -2179,3 +2179,13 @@ public class TakeOrder {
   }
 }
 ```
+
+## serviceloader/softdrink/orders/module-info.java
+
+```java
+module com.restaurants.orders {
+  requires com.restaurants.drinks;
+
+  uses com.restaurants.products.Drink;
+}
+```

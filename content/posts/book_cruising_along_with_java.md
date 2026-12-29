@@ -2199,3 +2199,5 @@ echo "Running with no vendors"
 java -p bin/lib \
   -m com.restaurants.orders/com.restaurants.process.TakeOrder
 ```
+
+## Implementing a Plug-in

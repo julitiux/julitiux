@@ -2155,3 +2155,27 @@ jar -c -f bin/lib/com.restaurant.drinks.jar -C bin/classes .
 ```
 
 ## Creating a Client Module
+
+## serviceloader/softdrink/orders/com/restaurants/process/TakeOrder.java
+
+```java
+package com.restaurants.process;
+
+import java.util.ServiceLoader;
+import com.restaurants.products.Drink;
+
+public class TakeOrder {
+  public class void main(String[] args) {
+    System.out.println ("We're ready to take your order");
+    System.out.println ("What would you like?");
+
+    var drinks = ServiceLoader.load(Drink.class);
+
+    for(var drink : drinks) {
+      System.out.println(drink.getInfo());
+    }
+
+    System.out.println("Please choose from the above.");
+  }
+}
+```

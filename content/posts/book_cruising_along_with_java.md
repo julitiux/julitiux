@@ -2105,7 +2105,7 @@ Current occupants of ISS: Oleg Kononenko, Nikolai Chub,
 
 ## Defining a Specification Module
 
-### serviceloader/softdrink/drinks/com/restaurant/products/Drink.java
+### serviceloader/softdrink/drinks/com/restaurants/products/Drink.java
 
 ```java
 package com.restaurants.products;
@@ -2117,5 +2117,18 @@ public interface Drink {
   default String getInfo() {
     return "%s [%d]ml".formatted(getName(), getSize());
   }
+}
+```
+
+### serviceloader/softdrink/drinks/com/restaurants/healt/LowCalorie.java
+
+```java
+package com.restaurants.healt;
+
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolice;
+
+@Retention(RetentionPolice.RUNTIME)
+public @interface LowCalorie {
 }
 ```

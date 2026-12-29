@@ -2153,3 +2153,5 @@ java -d bin/classes `find drinks -name *.java`
 jar -c -f bin/lib/com.restaurant.drinks.jar -C bin/classes .
 /bin/rm -rf bin/classes/*
 ```
+
+## Creating a Client Module

@@ -2189,3 +2189,13 @@ module com.restaurants.orders {
   uses com.restaurants.products.Drink;
 }
 ```
+
+```terminal
+javac -d bin/classes -p bin/lib `find orders -name *.java`
+jar -c -f bin/lib/com.restaurant.orders.jar -C bin/classes .
+/bin/rm -rf bin/classes/*
+
+echo "Running with no vendors"
+java -p bin/lib \
+  -m com.restaurants.orders/com.restaurants.process.TakeOrder
+```

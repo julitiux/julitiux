@@ -2123,12 +2123,21 @@ public interface Drink {
 ### serviceloader/softdrink/drinks/com/restaurants/healt/LowCalorie.java
 
 ```java
-package com.restaurants.healt;
+package com.restaurants.health;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolice;
 
 @Retention(RetentionPolice.RUNTIME)
 public @interface LowCalorie {
+}
+```
+
+## serviceloader/softdrink/drinks/module-info.java
+
+```java
+module com.restaurants.drinks {
+  exports com.restaurants.products;
+  exports com.restaurants.health;
 }
 ```

@@ -2141,3 +2141,15 @@ module com.restaurants.drinks {
   exports com.restaurants.health;
 }
 ```
+
+## serviceloader/softdrink/runbuild.sh
+
+```terminal
+/bin/rm -rf bin
+mkdir -p bin/classes
+mkdir -p bin/lib
+
+java -d bin/classes `find drinks -name *.java`
+jar -c -f bin/lib/com.restaurant.drinks.jar -C bin/classes .
+/bin/rm -rf bin/classes/*
+```

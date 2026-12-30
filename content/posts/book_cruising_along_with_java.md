@@ -2414,3 +2414,12 @@ Diet Pepsi [300]ml
 Coke [355]ml
 Diet Coke [355]ml
 ```
+
+```terminal
+System.out.println("Let's reload and then reiterate...");
+drinks.reload();
+
+for(var drink : drinks) {
+  System.out.println(drink.getInfo());
+}
+```

@@ -2263,3 +2263,13 @@ module com.cokevendor {
     com.cokevendor.cocacola.DietCoke;
 }
 ```
+
+```terminal
+javac -d bin/classes -p bin/lib `find cokevendor -name *.java`
+jar -c -f bin/lib/com.cokevendor.jar -C bin/classes .
+/bin/rm -rf bin/classes/*
+
+echo "Running with coke vendor"
+java -p bin/lib \
+  -m com.restaurants.orders/com.restaurants.process.TakeOrder
+```

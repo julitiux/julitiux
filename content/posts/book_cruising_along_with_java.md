@@ -2450,3 +2450,15 @@ ServiceLoader.load(Drink.class).stream()
 System.out.println("Please choose from the above.");
 System.out.println("");
 ```
+
+```terminal
+We're ready to take your order
+What would you like?
+Pepsi [355]ml
+Diet Pepsi [300]ml
+creating com.cokevendor.cocacola.Coke@3e3abc88
+Coke [355]ml
+creating com.cokevendor.cocacola.DietCoke@1b28cdfa
+Diet Coke [355]ml
+Please choose from the above.
+```

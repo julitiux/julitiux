@@ -2462,3 +2462,15 @@ creating com.cokevendor.cocacola.DietCoke@1b28cdfa
 Diet Coke [355]ml
 Please choose from the above.
 ```
+
+```java
+ServiceLoader.load(Drink.class).stream()
+  .filter(provider ->
+    provider.type().isAnnotationPresent(LowCalorie.class))
+  .map(ServiceLoader.Provider::get)
+  .map(Drink::getInfo)
+  .forEach(System.out::println);
+
+System.out.println("Please choose from the above.");
+System.out.println("")
+```

@@ -2377,3 +2377,22 @@ Please choose from the above.
 ```
 
 ## Reloading the Implementations
+
+```java
+System.out.println("We're ready to take your order");
+System.out.println("What would you like?");
+
+var drinks = ServiceLoader.load(Drink.class);
+
+for(var drink : drinks) {
+  System.out.println(drink.getInfo());
+}
+
+System.out.println("Please choose from the above.");
+System.out.println("");
+
+System.out.println("Let's reiterate...");
+for(var drink : drinks) {
+  System.out.println(drink.getInfo());
+}
+```

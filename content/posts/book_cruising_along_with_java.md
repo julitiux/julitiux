@@ -2276,7 +2276,7 @@ java -p bin/lib \
 
 Let's take a look at the output of the execution:
 
-```java
+```terminal
 Running with coke vendor
 We're ready to take your order
 What would you like?
@@ -2354,7 +2354,7 @@ module com.pepsivendor {
 ```
 
 ```terminal
-avac -d bin/classes -p bin/lib `find pepsivendor -name *.java`
+javac -d bin/classes -p bin/lib `find pepsivendor -name *.java`
 jar -c -f bin/lib/com.pepsivendor.jar -C bin/classes .
 /bin/rm -rf bin/classes/*
 
@@ -2415,11 +2415,23 @@ Coke [355]ml
 Diet Coke [355]ml
 ```
 
-```terminal
+```java
 System.out.println("Let's reload and then reiterate...");
 drinks.reload();
 
 for(var drink : drinks) {
   System.out.println(drink.getInfo());
 }
+```
+
+We saw the power of the ServiceLoader in terms of how it decouples the client code from the Implementations of the interface. It makes it easier to apply the Dependency Inversion Principle.
+
+```terminal
+Let's reload and then reiterate...
+Pepsi [355]ml
+Diet Pepsi [300]ml
+creating com.cokevendor.cocacola.Coke@6ce253f1
+Coke [355]ml
+creating com.cokevendor.cocacola.DietCoke@53d8d10a
+Diet Coke [355]ml
 ```

@@ -2273,3 +2273,18 @@ echo "Running with coke vendor"
 java -p bin/lib \
   -m com.restaurants.orders/com.restaurants.process.TakeOrder
 ```
+
+Let's take a look at the output of the execution:
+
+```java
+Running with coke vendor
+We're ready to take your order
+What would you like?
+creating com.cokevendor.cocacola.Coke@7adf9f5f
+Coke [355]ml
+creating com.cokevendor.cocacola.DietCoke@33c7353a
+Diet Coke [355]ml
+Please choose from the above.
+```
+
+## Implementing Additional Plug-ins

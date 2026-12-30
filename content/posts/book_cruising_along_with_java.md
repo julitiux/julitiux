@@ -2396,3 +2396,21 @@ for(var drink : drinks) {
   System.out.println(drink.getInfo());
 }
 ```
+
+```terminal
+We're ready to take your order
+What would you like?
+Pepsi [355]ml
+Diet Pepsi [300]ml
+creating com.cokevendor.cocacola.Coke@1fb3ebeb
+Coke [355]ml
+creating com.cokevendor.cocacola.DietCoke@3e3abc88
+Diet Coke [355]ml
+Please choose from the above.
+
+Let's reiterate...
+Pepsi [355]ml
+Diet Pepsi [300]ml
+Coke [355]ml
+Diet Coke [355]ml
+```

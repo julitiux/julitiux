@@ -2308,3 +2308,35 @@ public class Pepsi implements Drink {
   }
 }
 ```
+
+### serviceloader/softdrink/pepsivendor/com/pepsivendor/pepsicola/DietPepsi.java
+
+```java
+package com.pepsivendor.pepsicola;
+
+import com.restaurants.products.Drink;
+import com.restaurants.health.LowCalorie;
+
+@LowCalorie
+public class DietPepsi implements Drink {
+  private final int size;
+
+  public DietPepsi(int size) {
+    this.size = size;
+  }
+
+  public static DietPepsi provider() {
+    return new DietPepsi(300);
+  }
+
+  @Override
+  public String getName() {
+    return "Diet Pepsi";
+  }
+
+  @Override
+  public int getSize() {
+    return size;
+  }
+}
+```

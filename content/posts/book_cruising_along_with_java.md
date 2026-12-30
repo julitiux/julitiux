@@ -2133,7 +2133,7 @@ public @interface LowCalorie {
 }
 ```
 
-## serviceloader/softdrink/drinks/module-info.java
+### serviceloader/softdrink/drinks/module-info.java
 
 ```java
 module com.restaurants.drinks {
@@ -2142,7 +2142,7 @@ module com.restaurants.drinks {
 }
 ```
 
-## serviceloader/softdrink/runbuild.sh
+### serviceloader/softdrink/runbuild.sh
 
 ```terminal
 /bin/rm -rf bin
@@ -2156,7 +2156,7 @@ jar -c -f bin/lib/com.restaurant.drinks.jar -C bin/classes .
 
 ## Creating a Client Module
 
-## serviceloader/softdrink/orders/com/restaurants/process/TakeOrder.java
+### serviceloader/softdrink/orders/com/restaurants/process/TakeOrder.java
 
 ```java
 package com.restaurants.process;
@@ -2180,7 +2180,7 @@ public class TakeOrder {
 }
 ```
 
-## serviceloader/softdrink/orders/module-info.java
+### serviceloader/softdrink/orders/module-info.java
 
 ```java
 module com.restaurants.orders {
@@ -2202,7 +2202,7 @@ java -p bin/lib \
 
 ## Implementing a Plug-in
 
-## serviceloader/softdrink/cokevendor/com/cokevendor/cocacola/Coke.java
+### serviceloader/softdrink/cokevendor/com/cokevendor/cocacola/Coke.java
 
 ```java
 package com.cokevendor.cocacola;
@@ -2226,7 +2226,7 @@ public class Coke implements Drink {
 }
 ```
 
-## serviceloader/softdrink/cokevendor/com/cokevendor/cocacola/DietCoke.java
+### serviceloader/softdrink/cokevendor/com/cokevendor/cocacola/DietCoke.java
 
 ```java
 package com.cokevendor.cocacola;
@@ -2252,7 +2252,7 @@ public class DietCoke implements Drink {
 }
 ```
 
-## serviceloader/softdrink/cokevendor/module-info.java
+### serviceloader/softdrink/cokevendor/module-info.java
 
 ```java
 module com.cokevendor {
@@ -2288,3 +2288,23 @@ Please choose from the above.
 ```
 
 ## Implementing Additional Plug-ins
+
+### serviceloader/softdrink/pepsivendor/com/pepsivendor/pepsicola/Pepsi.java
+
+```java
+package com.pepsivendor.pepsicola;
+
+import com.restaurants.products.Drink;
+
+public class Pepsi implements Drink {
+  @Override
+  public String getName() {
+    return "Pepsi";
+  }
+
+  @Override
+  return public int getSize() {
+    return 355;
+  }
+}
+```

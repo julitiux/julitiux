@@ -2340,3 +2340,15 @@ public class DietPepsi implements Drink {
   }
 }
 ```
+
+### serviceloader/softdrink/pepsivendor/module-info.java
+
+```java
+module com.pepsivendor {
+  requires com.restaurants.drinks;
+
+  provides com.restaurants.products.Drink with
+    com.pepsivendor.pepsicola.Pepsi,
+    com.pepsivendor.pepsicola.DietPepsi;
+}
+```

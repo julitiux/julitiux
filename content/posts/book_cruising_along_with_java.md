@@ -2362,3 +2362,16 @@ echo "Running with coke and pepsi vendors"
 java -p bin/lib \
   -m com.restaurants.orders/com.restaurants.process.TakeOrder
 ```
+
+```terminal
+Running with coke and pepsi vendors
+We're ready to take your order
+What would you like?
+Pepsi [355]ml
+Diet Pepsi [300]ml
+creating com.cokevendor.cocacola.Coke@1fb3ebeb
+Coke [355]ml
+creating com.cokevendor.cocacola.DietCoke@3e3abc88
+Diet Coke [355]ml
+Please choose from the above.
+```

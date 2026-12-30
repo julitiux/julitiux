@@ -2435,3 +2435,5 @@ Coke [355]ml
 creating com.cokevendor.cocacola.DietCoke@53d8d10a
 Diet Coke [355]ml
 ```
+
+## Functional Style Iteration

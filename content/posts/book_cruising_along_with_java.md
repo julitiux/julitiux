@@ -2352,3 +2352,13 @@ module com.pepsivendor {
     com.pepsivendor.pepsicola.DietPepsi;
 }
 ```
+
+```terminal
+avac -d bin/classes -p bin/lib `find pepsivendor -name *.java`
+jar -c -f bin/lib/com.pepsivendor.jar -C bin/classes .
+/bin/rm -rf bin/classes/*
+
+echo "Running with coke and pepsi vendors"
+java -p bin/lib \
+  -m com.restaurants.orders/com.restaurants.process.TakeOrder
+```

@@ -2251,3 +2251,15 @@ public class DietCoke implements Drink {
   }
 }
 ```
+
+## serviceloader/softdrink/cokevendor/module-info.java
+
+```java
+module com.cokevendor {
+  requires com.restaurants.drinks;
+
+  provides com.restaurants.products.Drink with
+    com.cokevendor.cocacola.Coke,
+    com.cokevendor.cocacola.DietCoke;
+}
+```

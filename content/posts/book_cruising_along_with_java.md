@@ -2437,3 +2437,16 @@ Diet Coke [355]ml
 ```
 
 ## Functional Style Iteration
+
+```java
+System.out.println("We're ready to take your order");
+System.out.println("What would you like?");
+
+ServiceLoader.load(Drink.class).stream()
+  .map(ServiceLoader.Provider::get)
+  .map(Drink::getInfo)
+  .forEach(System.out::println);
+
+System.out.println("Please choose from the above.");
+System.out.println("");
+```
